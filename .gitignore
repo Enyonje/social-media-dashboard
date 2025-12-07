@@ -1,0 +1,15 @@
+# Node.js
+node_modules/
+dist/
+.env
+*.log
+
+# Docker
+docker-compose.override.yml
+
+# Prisma
+prisma/migrations/
+
+# OS
+.DS_Store
+Thumbs.db

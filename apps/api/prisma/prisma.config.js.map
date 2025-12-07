@@ -1,0 +1,1 @@
+{"version":3,"file":"prisma.config.js","sourceRoot":"","sources":["prisma.config.ts"],"names":[],"mappings":";;AAAA,2CAA8C;AAE9C,kBAAe,IAAA,qBAAY,EAAC;IAC1B,UAAU,EAAE;QACV,EAAE,EAAE;YACF,QAAQ,EAAE,YAAY,EAAE,aAAa;YACrC,GAAG,EAAE,OAAO,CAAC,GAAG,CAAC,YAAa,EAAE,2BAA2B;SAC5D;KACF;CACF,CAAC,CAAC"}
